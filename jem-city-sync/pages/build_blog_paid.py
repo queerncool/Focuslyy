@@ -7,7 +7,8 @@ BK = os.path.join(HERE, '..', 'page-backups') + '/'
 post = json.load(open(BK + 'how-do-influencers-make-money.live-snapshot-nov25.json'))['fieldData']
 creator_post = json.load(open(BK + 'creator-ugc-platforms-blog.live-snapshot-nov25.json'))['fieldData']['blog-summary']
 body = post['blog-summary']
-DATE = 'November 25, 2026'
+CHECKED = 'November 25, 2026'   # when the platform and IRS pages were read
+UPDATED = 'December 1, 2026'     # publish date
 
 def sub(old, new):
     global body
@@ -18,7 +19,7 @@ def a(href, text): return f'<a href="{href}" rel="nofollow noopener" target="_bl
 J = 'https://www.jem.social'
 
 # 1. intro
-sub('<p><em>Last updated: November 2026</em></p>', f'<p><strong>Last updated: {DATE}</strong></p>')
+sub('<p><em>Last updated: November 2026</em></p>', f'<p><strong>Last updated: {UPDATED}</strong></p>')
 sub('Most creators combine several of these instead of relying on one.</p>',
     'Most creators combine several of these instead of relying on one. How you get paid depends on the stream: brands pay a fee, send product or pay a commission, platforms pay once you pass their thresholds, and your audience pays you directly.</p>')
 sub('It does not quote earnings figures, because rates vary too much by niche, platform and audience to give honest averages.',
@@ -51,7 +52,7 @@ TT = 'https://support.tiktok.com/en/business-and-creator/creator-rewards-program
 IG = 'https://help.instagram.com/493264770320965'
 IG2 = 'https://help.instagram.com/478012211024479'
 sub('<p>Some platforms share revenue with creators who meet their eligibility rules. Those rules, payout structures and available programs differ by platform and change often. Check the official creator pages for YouTube, TikTok and Instagram for current requirements before you plan around any of them.</p>',
-    f'<p>Some platforms share revenue with creators who meet their eligibility rules. These are the rules each platform publishes, checked on {DATE}. They change often, so read the source before you plan around any of them.</p>'
+    f'<p>Some platforms share revenue with creators who meet their eligibility rules. These are the rules each platform publishes, checked on {CHECKED}. They change often, so read the source before you plan around any of them.</p>'
     '<ul>'
     '<li><strong>YouTube.</strong> The YouTube Partner Program allows revenue sharing from ads served on your content. A channel becomes eligible with 1,000 subscribers and either 4,000 qualified public watch hours in the past 12 months or 10 million qualified Shorts views in the past 90 days. YouTube also lists an earlier tier at 500 subscribers, 3 qualified uploads in 90 days and either 3,000 watch hours or 3 million Shorts views, which opens channel memberships. Meeting a threshold does not guarantee entry, because YouTube reviews each channel against its monetization policies. YouTube says it is updating Partner Program terms from February 1, 2027. (' + a(YT, 'YouTube Help') + ', ' + a(YT2, 'YouTube for Creators') + ')</li>'
     '<li><strong>TikTok.</strong> The Creator Rewards Program needs a personal account in an eligible country, an age of 18 or older, at least 10,000 followers and at least 100,000 video views in the last 30 days. Videos must be at least one minute long, and each one needs 1,000 qualified For You feed views to collect rewards. (' + a(TT, 'TikTok Support') + ')</li>'
@@ -66,7 +67,7 @@ IRS3 = 'https://www.irs.gov/businesses/understanding-your-form-1099-k'
 IRS4 = 'https://www.irs.gov/faqs/small-business-self-employed-other-business/form-1099-nec-independent-contractors/form-1099-nec-independent-contractors'
 sub('<h2>Common mistakes that keep creators unpaid</h2>',
     '<h2>Taxes on creator income (US)</h2>'
-    '<p>If a brand pays you as an independent contractor, the money is usually self-employment income. The IRS says you have to file an income tax return if your net earnings from self-employment were $400 or more, and that those earnings are generally subject to self-employment tax, which covers Social Security and Medicare. A brand that pays you $600 or more in a year may send you a Form 1099-NEC, and for payments made after December 31, 2025 the reporting threshold is $2,000. Whether or not you receive a form such as a Form 1099-K, the IRS says you must still report any income on your tax return. (' + a(IRS1, 'IRS: self-employed individuals tax center') + ', ' + a(IRS2, 'self-employment tax') + ', ' + a(IRS4, 'Form 1099-NEC FAQ') + ', ' + a(IRS3, 'Form 1099-K') + f'; checked {DATE}.) Ask an accountant what applies to you. This is general information, not tax advice.</p>'
+    '<p>If a brand pays you as an independent contractor, the money is usually self-employment income. The IRS says you have to file an income tax return if your net earnings from self-employment were $400 or more, and that those earnings are generally subject to self-employment tax, which covers Social Security and Medicare. A brand that pays you $600 or more in a year may send you a Form 1099-NEC, and for payments made after December 31, 2025 the reporting threshold is $2,000. Whether or not you receive a form such as a Form 1099-K, the IRS says you must still report any income on your tax return. (' + a(IRS1, 'IRS: self-employed individuals tax center') + ', ' + a(IRS2, 'self-employment tax') + ', ' + a(IRS4, 'Form 1099-NEC FAQ') + ', ' + a(IRS3, 'Form 1099-K') + f'; checked {CHECKED}.) Ask an accountant what applies to you. This is general information, not tax advice.</p>'
     '<h2>Common mistakes that keep creators unpaid</h2>')
 
 # 7. open campaigns cards before the closing CTA
@@ -83,7 +84,7 @@ cards = (
 )
 sub('<h2>Send your first three pitches this week</h2>',
     '<h2>Open campaigns you can apply to now</h2>'
-    f'<p>These listings were open on the Jem Social Opportunity Board on {DATE}. Three pay a monthly base plus bonuses and one is gifted, so you can see how the pay differs. Listings close and change, so check the board for what is live today.</p>'
+    f'<p>These listings were open on the Jem Social Opportunity Board on {UPDATED}. Three pay a monthly base plus bonuses and one is gifted, so you can see how the pay differs. Listings close and change, so check the board for what is live today.</p>'
     f'<div data-rt-embed-type="true">{style}<div class="cpx-opps">{cards}</div></div>'
     f'<p><a href="{J}/opportunities?source=blog">See every open campaign on the Jem Social Opportunity Board</a>. Applying is free.</p>'
     '<h2>Send your first three pitches this week</h2>')
@@ -98,7 +99,7 @@ fd = {
     'faq-5-question': 'How and when do influencers get paid?',
     'faq-5-answer': 'It depends on the deal. Brands pay a fee, product or a commission, and you should agree the amount, the date and the method before you start. Platforms pay once you pass their thresholds. On Jem Social, the brand pays through the platform, the funds are held until the brand approves your content, and then they are released to you.',
     'faq-1-answer': 'Influencers earn from brand sponsorships, UGC deals, affiliate commissions, platform payouts, their own products, memberships and events. Most combine two or more streams. Brand-paid work is usually the first to start, and brands pay a fee, send product or pay a commission on sales.',
-    'updated-date': datetime.datetime(2026, 11, 25, 13, 0).strftime('%Y-%m-%dT%H:%M:%S.000Z'),
+    'updated-date': datetime.datetime(2026, 12, 1, 13, 0).strftime('%Y-%m-%dT%H:%M:%S.000Z'),
     'related-posts': list(post['related-posts']) + ['6adcff4c71fcc71a877db103'],
 }
 assert len(fd['meta-title']) <= 60, len(fd['meta-title'])
