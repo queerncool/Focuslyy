@@ -26,6 +26,7 @@ const fd = JSON.parse(fs.readFileSync(SP + patch)).fieldData;
       set('.text-block-54', fd['hero-badge']);
       set('.hero-section-1 a.button._1 .text-block-92', fd['hero-button-1-text']);
       set('.section-47 .w-richtext', fd['editors-note-content']);
+      if (fd['steps-section-heading']) set('.section-50 .heading-68', fd['steps-section-heading']);
       set('.section-53 .heading-76', fd['guide-section-heading']);
       set('.section-53 .rich-text-block-14', fd['guide-section-content']);
       set('.section-54 .heading-74', fd['cta-section-heading']);
