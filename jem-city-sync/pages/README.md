@@ -19,4 +19,4 @@ render it on an existing live page's template:
     NODE_PATH=$(npm root -g) node preview.js influencer-marketing-campaign managed_patch.json prev_managed
     python3 push_draft.py managed        # creates a DRAFT item (never publishes); rerun to update it
 
-Publishing is a separate step, done only when the owner says to: `jem_sync.publish([id])` with the id in `out/managed_id.txt`.
+Publishing is a separate step, done only when the owner says to: `python3 publish_page.py managed`. (`jem_sync.publish()` targets the city-pages collection, not this one.)
