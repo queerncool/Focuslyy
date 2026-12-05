@@ -3,10 +3,10 @@ SLUG = 'managed-canvas-ugc'
 PILLAR_INFLUENCER_MARKETING = '6a2f0e2d9c1c48fe156a6e2d'   # same pillar as the influencer-marketing-campaign page
 
 # Facts on this page, and where they come from:
-#   - Managed from $1,500 a month, month to month, creator fees separate: confirmed by the Jem Social owner (Dec 2026).
+#   - Managed from $1,500 a month plus a $1,000 setup fee, month to month, creator fees separate: confirmed by the Jem Social owner (Dec 2026).
 #   - What managed covers (brief, creator search and outreach, agreements, management, content collection, monthly
-#     report, one campaign manager): the managed-services proposal decks. The decks' package sizes and prices
-#     ($599 / $1,198 plus a $1,000 initiation fee) are NOT used here: they are not the $1,500 plan.
+#     report, one campaign manager): the managed-services proposal decks. The decks' own package sizes and prices
+#     are NOT used here: managed Canvas UGC is priced as in the line above.
 #   - Canvas UGC definition and the Suss figures: jem.social/case-studies/suss-canvas-ugc.
 #   - $69/mo (reg. $99), 7-day free trial, funds held until approval: same wording as the other buyer pages.
 BOOK = 'https://tidycal.com/bree2/jem-social-managed-services-discovery?utm_source=jem_site&amp;utm_medium=landing-page&amp;utm_campaign=managed_canvas_ugc&amp;utm_content=book_a_call'
@@ -25,7 +25,7 @@ guide = (
     + table(['What you get', 'Self-serve', 'Managed'], [
         ['Who runs the campaign', 'You', 'Jem Social'],
         ['Finding creators', 'Post a brief and creators apply to you, or search creators yourself', 'Jem Social searches for creators and contacts them for you'],
-        ['Jem Social cost', '$69/mo (reg. $99) after a 7-day free trial, billed monthly', 'From $1,500 a month, month to month'],
+        ['Jem Social cost', '$69/mo (reg. $99) after a 7-day free trial, billed monthly', 'From $1,500 a month, month to month, plus a $1,000 setup fee'],
         ['Creator fees', 'Separate, agreed with each creator', 'Separate, set in each creator agreement'],
     ]) +
     '<p>Self-serve suits teams that want to pick the creators themselves. Managed suits teams that want someone else to run the whole campaign.</p>'
@@ -39,8 +39,8 @@ guide = (
     '<li><strong>Management.</strong> We run the campaign from the brief to the posts, keep creators to their deadlines and collect the content.</li>'
     '<li><strong>Reporting.</strong> You get a monthly report on reach, engagement, conversions and content.</li>'
     '</ol>'
-    '<p>You get one dedicated campaign manager. Managed starts at $1,500 a month, month to month. Creator fees are separate.</p>'
-    + cta_row(BOOK, 'Book a call &rarr;', 'Month to month. Creator fees are separate.') +
+    '<p>You get one dedicated campaign manager. Managed starts at $1,500 a month, month to month, plus a $1,000 setup fee. Creator fees are separate.</p>'
+    + cta_row(BOOK, 'Book a call &rarr;', 'Month to month, plus a $1,000 setup fee. Creator fees are separate.') +
 
     '<h3>What one Canvas UGC campaign did</h3>'
     '<p>Jem Social ran Canvas UGC for Suss, a dating safety web app, at its launch. Two creators opened new Instagram and TikTok accounts and posted 1 to 2 times a day.</p>'
@@ -51,7 +51,7 @@ guide = (
         ['First-week sales', '$3,000'],
         ['Cost per sign-up', '$0.83'],
     ]) +
-    '<p>These figures count creator pay only, so they don&#x27;t include a management fee, and sales for the first week only. It was one campaign, not a promise of results. The ' + a(CASE, 'case study') + ' has the full numbers and a comparison with paid ads.</p>'
+    '<p>These figures count creator pay only, so they don&#x27;t include a management or setup fee, and sales for the first week only. It was one campaign, not a promise of results. The ' + a(CASE, 'case study') + ' has the full numbers and a comparison with paid ads.</p>'
 
     '<h3>Run it yourself instead</h3>'
     '<p>If you&#x27;d rather choose the creators, ' + a(brief_url(SLUG), 'post a free brief') + ' and creators apply to you. Posting needs no card, and you only pay if you book creators through Jem. Or search creators yourself for $69/month, billed monthly, after a 7-day free trial. You pay through Jem Social, and the funds are held until you approve the content.</p>'
@@ -67,15 +67,15 @@ guide = (
 )
 
 hero_text = (
-    '<p>Jem Social can run Canvas UGC for your brand. We find and contact the creators, manage the campaign and send you a report each month. Managed starts at $1,500 a month, month to month, and creator fees are separate. Prefer to run it yourself? Post a free brief and creators apply to you.</p>'
-    + stats([('$1,500/mo', 'Managed, from. Creator fees separate'), ('Monthly', 'Month to month, no fixed term'), ('$69/mo', 'Self-serve, after a 7-day trial')])
+    '<p>Jem Social can run Canvas UGC for your brand. We find and contact the creators, manage the campaign and send you a report each month. Managed starts at $1,500 a month, month to month, plus a $1,000 setup fee, and creator fees are separate. Prefer to run it yourself? Post a free brief and creators apply to you.</p>'
+    + stats([('$1,500/mo', 'Managed, from. Plus $1,000 setup fee'), ('Monthly', 'Month to month, no fixed term'), ('$69/mo', 'Self-serve, after a 7-day trial')])
 )
 
 faqs = [
     ('What is managed Canvas UGC?', 'Jem Social runs Canvas UGC for you. We find and contact the creators, handle the agreements, manage the campaign and send you a monthly report. In Canvas UGC, a creator opens new Instagram and TikTok accounts for your brand and posts 1 to 2 times a day, depending on the agreement.'),
-    ('How much does managed Canvas UGC cost?', 'Managed Canvas UGC from Jem Social starts at $1,500 a month. Creator fees are separate and set in each creator agreement. Creators are paid a base rate, for example $300, plus a CPM bonus based on views.'),
+    ('How much does managed Canvas UGC cost?', 'Managed Canvas UGC from Jem Social starts at $1,500 a month, plus a $1,000 setup fee. Creator fees are separate and set in each creator agreement. Creators are paid a base rate, for example $300, plus a CPM bonus based on views.'),
     ('Is managed Canvas UGC month to month?', 'Yes. Managed Canvas UGC is month to month.'),
-    ('What is the difference between managed and self-serve Canvas UGC?', 'With self-serve, you book Canvas UGC creators on Jem Social yourself: post a brief and creators apply to you, or search creators for $69/mo (reg. $99) after a 7-day free trial. With managed, Jem Social runs the campaign for you, from $1,500 a month. Creator fees are separate either way.'),
+    ('What is the difference between managed and self-serve Canvas UGC?', 'With self-serve, you book Canvas UGC creators on Jem Social yourself: post a brief and creators apply to you, or search creators for $69/mo (reg. $99) after a 7-day free trial. With managed, Jem Social runs the campaign for you, from $1,500 a month plus a $1,000 setup fee. Creator fees are separate either way.'),
     ('What did Canvas UGC do for Suss?', 'Jem Social ran Canvas UGC for Suss, a dating safety web app, at its launch. Two creators were paid $950 in total. Suss got 1,150 waitlist sign-ups and $3,000 in sales in its first week, or $0.83 per sign-up. That counts creator pay only, and it was one campaign, not a promise of results.'),
     ('How do I get started with managed Canvas UGC?', 'Book a discovery call. We\'ll talk through your goals and whether managed or self-serve fits you better.'),
     ('Can I choose the creators myself?', 'Yes, on the self-serve route. Post a free brief and creators apply to you, or search creators on Jem Social. You pay through the platform, and funds are held until you approve the content.'),
@@ -87,19 +87,19 @@ fd = {
     'pillar-page': PILLAR_INFLUENCER_MARKETING,
     'show-guide-section': True,
     'meta-title': 'Managed Canvas UGC: We Run It for You | Jem Social',
-    'meta-description': 'Jem Social runs Canvas UGC for your brand: new Instagram and TikTok accounts, managed for you. From $1,500/month, month to month. Creator fees separate.',
+    'meta-description': 'Jem Social runs Canvas UGC for your brand: new Instagram and TikTok accounts, managed for you. From $1,500/month plus $1,000 setup. Creator fees separate.',
     'hero-badge': 'MANAGED CANVAS UGC',
     'hero-title': 'Managed Canvas UGC: we run it for you',
-    'hero-lead': 'From $1,500 a month, month to month.',
+    'hero-lead': 'From $1,500 a month plus a $1,000 setup fee.',
     'hero-description': css_embed() + hero_text,
     'hero-button-1-text': 'Jump to the guide',
     'hero-stat-1-label': 'Managed Canvas UGC',
-    'editors-note-content': '<p>Canvas UGC is a creator format where a creator opens new Instagram and TikTok accounts for your brand and posts 1 to 2 times a day. Managed Canvas UGC means Jem Social runs it for you, from $1,500 a month, month to month. Creator fees are separate.</p>',
+    'editors-note-content': '<p>Canvas UGC is a creator format where a creator opens new Instagram and TikTok accounts for your brand and posts 1 to 2 times a day. Managed Canvas UGC means Jem Social runs it for you, from $1,500 a month plus a $1,000 setup fee, month to month. Creator fees are separate.</p>',
     'steps-section-heading': 'Or run Canvas UGC yourself in three steps.',
     'guide-section-badge': 'MANAGED SERVICE',
     'guide-section-heading': 'How managed Canvas UGC works',
     'faq-section-heading': 'Frequently Asked Questions',
     'cta-section-heading': 'Book a call, or start with a free trial.',
-    'cta-section-description': '<p>' + a(BOOK, 'Book a call') + ' to talk through managed Canvas UGC, from $1,500 a month, month to month. Or run it yourself: start a 7-day free trial ($69/month, billed monthly) and search creators by niche, city, followers and engagement.</p>',
+    'cta-section-description': '<p>' + a(BOOK, 'Book a call') + ' to talk through managed Canvas UGC, from $1,500 a month plus a $1,000 setup fee, month to month. Or run it yourself: start a 7-day free trial ($69/month, billed monthly) and search creators by niche, city, followers and engagement.</p>',
 }
 finish('managed', fd, faqs, guide)
