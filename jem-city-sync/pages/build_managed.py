@@ -17,7 +17,7 @@ BLOG = JEM + '/blog/ugc-agency-vs-platform'
 guide = (
     '<div data-rt-embed-type="true"><div id="Creators"></div></div>'
     '<h3>What Canvas UGC is</h3>'
-    '<p>Canvas UGC is a creator format. A creator opens brand-new Instagram and TikTok accounts for your brand and posts about it 1 to 2 times a day, depending on the agreement. The creator is paid a base rate, for example $300, plus a CPM bonus: extra pay for every thousand views the posts get.</p>'
+    '<p>Canvas UGC is a creator format. A creator opens brand-new Instagram and TikTok accounts for your brand and posts about it 1 to 2 times a day, depending on the agreement. Creator pay can start at $250 base pay plus $2 per 1,000 views, depending on the agreement.</p>'
     '<p>That&#x27;s different from a one-off UGC video or a single sponsored post. You get a steady run of posts on accounts built around your product, and the creator earns more when the posts get seen. For how it ran at one app launch, read the ' + a(CASE, 'Suss Canvas UGC case study') + '.</p>'
 
     '<h3>Self-serve or managed</h3>'
@@ -73,7 +73,7 @@ hero_text = (
 
 faqs = [
     ('What is managed Canvas UGC?', 'Jem Social runs Canvas UGC for you. We find and contact the creators, handle the agreements, manage the campaign and send you a monthly report. In Canvas UGC, a creator opens new Instagram and TikTok accounts for your brand and posts 1 to 2 times a day, depending on the agreement.'),
-    ('How much does managed Canvas UGC cost?', 'Managed Canvas UGC from Jem Social starts at $1,500 a month, plus a $1,000 setup fee. Creator fees are separate and set in each creator agreement. Creators are paid a base rate, for example $300, plus a CPM bonus based on views.'),
+    ('How much does managed Canvas UGC cost?', 'Managed Canvas UGC from Jem Social starts at $1,500 a month, plus a $1,000 setup fee. Creator fees are separate and set in each creator agreement. Canvas UGC creator pay can start at $250 base pay + $2 per 1,000 views.'),
     ('Is managed Canvas UGC month to month?', 'Yes. Managed Canvas UGC is month to month.'),
     ('What is the difference between managed and self-serve Canvas UGC?', 'With self-serve, you book Canvas UGC creators on Jem Social yourself: post a brief and creators apply to you, or search creators for $69/mo (reg. $99) after a 7-day free trial. With managed, Jem Social runs the campaign for you, from $1,500 a month plus a $1,000 setup fee. Creator fees are separate either way.'),
     ('What did Canvas UGC do for Suss?', 'Jem Social ran Canvas UGC for Suss, a dating safety web app, at its launch. Two creators were paid $950 in total. Suss got 1,150 waitlist sign-ups and $3,000 in sales in its first week, or $0.83 per sign-up. That counts creator pay only, and it was one campaign, not a promise of results.'),
